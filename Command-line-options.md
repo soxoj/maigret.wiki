@@ -8,6 +8,8 @@ You can specify several usernames separated by space. Username(s) option is **ma
 
 `--tags` - Filter sites for searching by tags: sites categories and two-letter country codes. E.g. photos, dating, sport; en, ru, global. Multiple tags can be associated with one site. **Warning: tags markup is not stable now.**
 
+`--timeout` - Time (in seconds) to wait for responses from sites. The default timeout is 10s. A longer timeout will be more likely to get results from slow sites. On the other hand, this may cause a long delay to gather all results. The choice of the right timeout should be carried out taking into account the bandwidth of the Internet connection.
+
 `--parse` - Parse page by URL and extract username and IDs to use for search.
 
 `--print-not-found` - Print sites where the username was not found.
@@ -34,10 +36,12 @@ You can specify several usernames separated by space. Username(s) option is **ma
 
 `-v`, `--verbose` - Display extra information and metrics. _(loglevel=WARNING)_
 
-`-d`, `--debug` - Display debugging information and sites responses. _(loglevel=DEBUG)_
+`-d`, `--debug` - Display debugging information and site responses. _(loglevel=DEBUG)_
 
 ### Service flags
 
 `--version` - Display version information and dependencies.
 
-`--self-check` - Do self-checking for sites and database and disable non-working ones **for current search session** by default. Useful for testing new internet connection (it depends on provider/hosting on which sites there will be censorship stub or captcha display). After checking Maigret asks if you want to save updates, answering y/Y will rewrite the local sites database.
+`--self-check` - Do self-checking for sites and database and disable non-working ones **for current search session** by default. Useful for testing new internet connection (it depends on provider/hosting on which sites there will be censorship stub or captcha display). After checking Maigret asks if you want to save updates, answering y/Y will rewrite the local database.
+
+`-j`, `--json` - Load data from a JSON file or an online, valid, JSON file.

@@ -6,11 +6,31 @@ You can specify several usernames separated by space. Username(s) option is **ma
 
 ### Run flags
 
+`--tags` - Filter sites for searching by tags: sites categories and two-letter country codes. E.g. photos, dating, sport; en, ru, global. Multiple tags can be associated with one site. **Warning: tags markup is not stable now.**
+
 `--parse` - Parse page by URL and extract username and IDs to use for search.
+
+`--print-not-found` - Print sites where the username was not found.
+
+`--no-recursion` - Disable parsing pages for other usernames and recursive search by them.
+
+`--print-errors` - Print errors messages: connection, captcha, site country ban, etc.
+
+`--use-disabled-sites` - Use disabled sites to search (may cause many false positives).
+
+### Reports
+
+`-P`, `--pdf` - Generate a PDF report.
+
+`--html` - Create an HTML report file.
+
+`-x`, `--xmind` - Generate an Xmind 8 mindmap.
+
+`--csv` - Create CSV report (just a table of results).
 
 ### Verbose settings
 
-`--info` - Display service information. (loglevel=INFO)
+`--info` - Display service information. _(loglevel=INFO)_
 
 `-v`, `--verbose` - Display extra information and metrics. _(loglevel=WARNING)_
 

@@ -2,7 +2,7 @@
 
 `maigret username1 username2 ...`
 
-You can specify several usernames separated by space. Username(s) option is **mandatory**. If you just want to start a service mode (e.g. self-check, see below), you can specify `-` as a username to skip search. 
+You can specify several usernames separated by space. Username(s) option is **mandatory**. If you just want to start a service mode (e.g. self-check, see below), you can specify `-` as a username to skip a search phase. 
 
 ### Run flags
 

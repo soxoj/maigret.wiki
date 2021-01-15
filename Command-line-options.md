@@ -22,21 +22,25 @@ You can specify several usernames separated by space. Username(s) option is **ma
 
 ### Reports
 
-`-P`, `--pdf` - Generate a PDF report.
+`-P`, `--pdf` - Generate a PDF report (general report on all usernames).
 
-`--html` - Create an HTML report file.
+`-H`, `--html` - Generate an HTML report file (general report on all usernames).
 
-`-x`, `--xmind` - Generate an Xmind 8 mindmap.
+`-X`, `--xmind` - Generate an XMind 8 mindmap (one report per username).
 
-`--csv` - Create CSV report (just a table of results).
+`-C`, `--csv` - Generate a CSV report  (one report per username).
+
+`-T`, `--txt` - Generate a TXT report  (one report per username).
+
+`-fo`, `--folderoutput` - Results will be saved to this folder, `results` by default. Will be created if doesn't exist.
 
 ### Verbose settings
 
-`--info` - Display service information. _(loglevel=INFO)_
-
 `-v`, `--verbose` - Display extra information and metrics. _(loglevel=WARNING)_
 
-`-d`, `--debug` - Display debugging information and site responses. _(loglevel=DEBUG)_
+`-vv`, `--info` - Display service information. _(loglevel=INFO)_
+
+`-vvv`, `--debug`, `-d`  - Display debugging information and site responses. _(loglevel=DEBUG)_
 
 ### Service flags
 

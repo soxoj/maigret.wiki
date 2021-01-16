@@ -11,7 +11,7 @@ There are several types of tags:
 
 1. Site subject/type and interests of its users. Full list given below. 
 
-`photo`, `art`, `dating`, `gaming`, `news`, `forum`, `webcam`, `freelance`, `porn`, `shopping`, `music`, `coding`, `hacking`, `hobby`, `wiki`, `writing`, `reading`, `discussions`.
+`photo`, `art`, `dating`, `gaming`, `news`, `forum`, `webcam`, `freelance`, `porn`, `shopping`, `music`, `coding`, `hacking`, `hobby`, `wiki`, `writing`, `reading`, `discussions`, `blogs`.
 
 ### Using
 

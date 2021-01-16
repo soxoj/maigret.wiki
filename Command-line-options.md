@@ -6,7 +6,13 @@ You can specify several usernames separated by space. Username(s) option is **ma
 
 ### Run flags
 
-`--tags` - Filter sites for searching by tags: sites categories and two-letter country codes. E.g. photos, dating, sport; en, ru, global. Multiple tags can be associated with one site. **Warning: tags markup is not stable now.**
+`--tags` - Filter sites for searching by tags: sites categories and two-letter country codes. E.g. photo, dating, sport; jp, us, global. Multiple tags can be associated with one site. **Warning: tags markup is not stable now.**
+
+`-n`, `--max-connections` - Allowed number of concurrent connections. 100 by default.
+
+`-a`, `--all-sites` - Use all sites for scan. 500 top sites by default are used.
+
+`--top-sites` - Count of sites for scan ranked by Alexa Top. 500 by default.
 
 `--timeout` - Time (in seconds) to wait for responses from sites. The default timeout is 10s. A longer timeout will be more likely to get results from slow sites. On the other hand, this may cause a long delay to gather all results. The choice of the right timeout should be carried out taking into account the bandwidth of the Internet connection.
 

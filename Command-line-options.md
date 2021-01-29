@@ -16,6 +16,8 @@ You can specify several usernames separated by space. Username(s) option is **ma
 
 `--timeout` - Time (in seconds) to wait for responses from sites. The default timeout is 10s. A longer timeout will be more likely to get results from slow sites. On the other hand, this may cause a long delay to gather all results. The choice of the right timeout should be carried out taking into account the bandwidth of the Internet connection.
 
+`--cookies-jar-file` - File with custom cookies in Netscape format (aka cookies.txt). You can install an extension to your browser to download own cookies ([Chrome](https://chrome.google.com/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/cookies-txt/)).  
+
 `--parse` - Parse page by URL and extract username and IDs to use for search.
 
 `--print-not-found` - Print sites where the username was not found.
@@ -25,6 +27,8 @@ You can specify several usernames separated by space. Username(s) option is **ma
 `--print-errors` - Print errors messages: connection, captcha, site country ban, etc.
 
 `--use-disabled-sites` - Use disabled sites to search (may cause many false positives).
+
+`--id-type` - Specify identifier(s) type (default: username). Supported types: gaia_id, vk_id, yandex_public_id, ok_id, wikimapia_uid. Currently, you must add `-a` flag to run a scan on sites with custom id types, sites will be filtered automatically.
 
 ### Reports
 

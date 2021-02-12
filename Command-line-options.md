@@ -42,6 +42,8 @@ You can specify several usernames separated by space. Username(s) option is **ma
 
 `-T`, `--txt` - Generate a TXT report  (one report per username).
 
+`-J`, `--json` - Generate a JSON report of specific type: simple, ndjson (one report per username). E.g. `--json ndjson`
+
 `-fo`, `--folderoutput` - Results will be saved to this folder, `results` by default. Will be created if doesn't exist.
 
 ### Verbose settings
@@ -58,4 +60,4 @@ You can specify several usernames separated by space. Username(s) option is **ma
 
 `--self-check` - Do self-checking for sites and database and disable non-working ones **for current search session** by default. Useful for testing new internet connection (it depends on provider/hosting on which sites there will be censorship stub or captcha display). After checking Maigret asks if you want to save updates, answering y/Y will rewrite the local database.
 
-`-j`, `--json` - Load data from a JSON file or an online, valid, JSON file.
+`-db` - Load Maigret database from a JSON file or an online, valid, JSON file.

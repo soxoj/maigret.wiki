@@ -9,12 +9,12 @@ There are several types of tags:
 
 1. Site engines. Most of them are forum engines now: `uCoz`, `vBulletin`, `XenForo` et al. Full list of engines stored in the Maigret database.
 
-1. Site subject/type and interests of its users. Full list given below. 
-
-`photo`, `art`, `dating`, `gaming`, `news`, `forum`, `webcam`, `freelance`, `porn`, `shopping`, `music`, `coding`, `hacking`, `hobby`, `wiki`, `writing`, `reading`, `discussions`, `blogs`, `streaming`, `career`.
+1. Site subject/type and interests of its users. Full list of 'standard' tags is [present in the source code](https://github.com/soxoj/maigret/blob/main/maigret/sites.py#L13) only for a moment. 
 
 ### Using
 
 `--tags en,jp` -- search on US and Japanese sites (actually marked as such in the Maigret database)
+
+`--tags coding` -- search on sites related to software development.
 
 `--tags uCoz` -- search on uCoz sites only (CIS regions)

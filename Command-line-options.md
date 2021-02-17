@@ -30,6 +30,8 @@ You can specify several usernames separated by space. Username(s) option is **ma
 
 `--id-type` - Specify identifier(s) type (default: username). Supported types: gaia_id, vk_id, yandex_public_id, ok_id, wikimapia_uid. Currently, you must add `-a` flag to run a scan on sites with custom id types, sites will be filtered automatically.
 
+`--ignore-ids` - Do not make search by the specified username or other ids. Useful for repeated scanning with found known irrelevant usernames.
+
 ### Reports
 
 `-P`, `--pdf` - Generate a PDF report (general report on all usernames).

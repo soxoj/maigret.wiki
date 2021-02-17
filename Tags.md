@@ -5,7 +5,7 @@ The use of tags allows you to select subset of the sites from big Maigret DB for
 **Warning: tags markup is not stable now.**
 
 There are several types of tags:
-1. Country codes: `us`, `jp`, `br`... ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)) and `global`. These tags reflect the site language and regional origin of its users and are then used to locate the owner of username while generating reports. The presence of the tag `global` implies that the regional origin is difficult to establish. There could be multiple tags for one site.
+1. Country codes: `us`, `jp`, `br`... ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)). These tags reflect the site language and regional origin of its users and are then used to locate the owner of username while generating reports. If the regional origin is difficult to establish or a site is positioned as worldwide, no country code is given. There could be multiple tags for one site.
 
 1. Site engines. Most of them are forum engines now: `uCoz`, `vBulletin`, `XenForo` et al. Full list of engines stored in the Maigret database.
 

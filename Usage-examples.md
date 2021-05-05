@@ -20,9 +20,9 @@ Start a search for accounts with username `machine42` only on Facebook.
 maigret machine42 --site Facebook
 ```
 
-Extract information from the Instagram page by URL and start a search for accounts with found usernames.
+Extract information from the Steam page by URL and start a search for accounts with found username `Machine42`.
 ```
-maigret - --parse https://www.instagram.com/machine42
+maigret --parse https://steamcommunity.com/profiles/76561199113454789
 ``` 
 
 Start a search for accounts with username `machine42` only on US and Japanese sites.

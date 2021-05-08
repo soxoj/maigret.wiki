@@ -4,12 +4,14 @@
 
 This is achieved by checking for accounts on a huge number of sites and gathering all the available information from web pages.
 
-The main goal of the project - give to OSINT researchers a **universal tool** for getting maximum information about a subject and for integration with other tools in automatization pipelines.
+The project's main goal - give to OSINT researchers a **universal tool** to get maximum information about a subject and integrate it with other tools in automatization pipelines.
 
 ---
 
 You may be interested in:
 
 - [Command line options description](https://github.com/soxoj/maigret/wiki/Command-line-options) and [usage examples](https://github.com/soxoj/maigret/wiki/Usage-examples)
+
+- [Features list](https://github.com/soxoj/maigret/wiki/Features)
 
 - [Project roadmap](https://github.com/soxoj/maigret/wiki/Roadmap)

@@ -35,6 +35,8 @@ Maigret will try to extract information about the account (including username an
 
 `--db` - Load Maigret database from a JSON file or an online, valid, JSON file.
 
+`--retries RETRIES` - Count of attempts to restart temporarily failed requests.
+
 ### Reports
 
 `-P`, `--pdf` - Generate a PDF report (general report on all usernames).

@@ -7,3 +7,4 @@ Maigret can search against not only ordinary usernames, but also through certain
 * **yandex_public_id** - Yandex sites inner letter user identifier. See also: [YaSeeker](https://github.com/HowToFind-bot/YaSeeker). 
 * **vk_id** - VK.com inner numeric user identifier.
 * **ok_id** - OK.ru inner numeric user identifier.
+* **yelp_userid** - Yelp inner user identifier.

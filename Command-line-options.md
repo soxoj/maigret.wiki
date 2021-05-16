@@ -9,7 +9,7 @@ Usernames are **not** mandatory as there are other operations modes (see below).
 
 `maigret --parse ACCOUNT_URL`
 
-Maigret will try to extract information about the account (including username and other ids) and will make a search by the extracted username and ids.
+Maigret will try to extract information about the account (including username and other ids) and will make a search by the extracted username and ids. [Examples](https://github.com/soxoj/maigret/wiki/Extracting-information-from-pages).
 
 ### Main options
 

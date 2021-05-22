@@ -3,14 +3,14 @@ This is the list of Maigret features.
 ## Personal info gathering
 
 Maigret does the [parsing of accounts webpages and extraction](https://github.com/soxoj/socid-extractor) of personal info, links to other profiles, etc.
-Extracted info displayed as an additional result in CLI output and as tabled in HTML and PDF reports.
+Extracted info displayed as an additional result in CLI output and as tables in HTML and PDF reports.
 Also, Maigret use found ids and usernames from links to start a recursive search.
 
 Enabled by default, can be disabled with `--no extracting`.
 
 ## Recursive search
 
-Maigret can extract some [common ids](https://github.com/soxoj/maigret/wiki/Supported-identifier-types) and usernames from links on the account page (often people placed links to other social sites) and immediately start new searches. All the gathered information will be displayed in CLI output and reports.
+Maigret can extract some [common ids](https://github.com/soxoj/maigret/wiki/Supported-identifier-types) and usernames from links on the account page (often people placed links to their other accounts) and immediately start new searches. All the gathered information will be displayed in CLI output and reports.
 
 Enabled by default, can be disabled with `--no-recursion`.
 
@@ -22,6 +22,8 @@ HTML/PDF reports contain:
 * profile photo
 * all the gathered personal info
 * additional information about supposed personal data (full name, gender, location), resulting from statistics of all found accounts
+
+Also, there is a short text report in the CLI output after the end of a searching phase.
 
 ## Tags
 
@@ -54,4 +56,6 @@ It allows getting additional info about the person and checking the existence of
 
 ## Simple API
 
-Maigret can be easily integrated with the use of Python package. Example of the official Telegram bot: https://github.com/soxoj/maigret-tg-bot
+Maigret can be easily integrated with the use of Python package [maigret](https://pypi.org/project/maigret/).
+
+Example: the official Telegram bot (https://github.com/soxoj/maigret-tg-bot)
